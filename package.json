@@ -34,7 +34,7 @@
     "react-dom": "^19.2.0",
     "server-only": "^0.0.1",
     "stripe": "22.6.2",
-    "zod": "^4.3.6"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@electric-sql/pglite": "0.5.8",
@@ -45,6 +45,6 @@
     "@types/react-dom": "^19.2.0",
     "prettier": "3.8.3",
     "typescript": "^5.9.3",
-    "vitest": "4.1.11"
+    "vitest": "4.1.12"
   }
 }
